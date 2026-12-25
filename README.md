@@ -410,6 +410,13 @@ const colorPickerProps: ColorPickerProps = {
 - **iOS**: WebKit WebView, automatic keyboard handling
 - **Android**: Android WebView, may need `showAndroidKeyboard()` for focus
 
+## ☕ Support
+
+The editor is free and MIT licensed. If it saved you time, you can help keep it maintained.
+
+[![Buy me a coffee](https://img.shields.io/badge/Buy_me_a_coffee-FFCB2E?style=for-the-badge&logo=buymeacoffee&logoColor=2B1B05)](https://buymeacoffee.com/vishaalkarthik)
+[![Sponsor on GitHub](https://img.shields.io/badge/Sponsor-17181C?style=for-the-badge&logo=githubsponsors&logoColor=EA4AAA)](https://github.com/sponsors/vishaal2002)
+
 ## 📄 License
 
 MIT
